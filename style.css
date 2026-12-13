@@ -1,0 +1,36 @@
+body{
+    font-family:Arial,sans-serif;
+    background:#fafafa;
+    margin:0;
+}
+
+.container{
+    max-width:700px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+h1{
+    font-size:42px;
+}
+
+.tagline{
+    color:#666;
+}
+
+.card{
+    background:white;
+    border:1px solid #eee;
+    border-radius:20px;
+    padding:24px;
+    margin-bottom:16px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 20px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:10px;
+}
