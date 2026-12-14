@@ -1,33 +1,53 @@
 <!DOCTYPE html>
 <html lang="pt">
+
 <head>
+
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
 
 <title>UPortal</title>
 
 <link rel="stylesheet" href="style.css">
+
 </head>
+
 <body>
 
 <div class="container">
 
 <header>
 
-<div class="logo">UPortal</div>
+<div class="logo">
+UPortal
+</div>
 
 <div class="tagline">
-Uma ideia. Uma história. Um desafio.
+Um apontamento. Uma viagem. Um desafio. Uma história...
 </div>
 
 <div class="date" id="todayDate"></div>
 
 </header>
 
-<div id="content"></div>
+<main id="content">
 
-<footer>
-3 minutos melhor investidos hoje.
+<div class="card">
+
+<p>
+A carregar conteúdo...
+</p>
+
+</div>
+
+</main>
+
+<footer class="footer">
+
+Volta amanhã para uma nova descoberta.
+
 </footer>
 
 </div>
@@ -36,72 +56,178 @@ Uma ideia. Uma história. Um desafio.
 
 <script>
 
-const hoje = new Date();
+const today = new Date();
 
-const yyyy = hoje.getFullYear();
+const year = today.getFullYear();
 
-const mm = String(
-hoje.getMonth()+1
-).padStart(2,"0");
+const month =
+String(today.getMonth() + 1)
+.padStart(2,"0");
 
-const dd = String(
-hoje.getDate()
-).padStart(2,"0");
+const day =
+String(today.getDate())
+.padStart(2,"0");
 
-const key =
-`${yyyy}-${mm}-${dd}`;
+const currentDate =
+`${year}-${month}-${day}`;
 
 document.getElementById(
 "todayDate"
-).innerText = key;
+).textContent = currentDate;
 
-const data = CONTENT[key];
+const content =
+CONTENT[currentDate];
 
-const el =
-document.getElementById("content");
+const target =
+document.getElementById(
+"content"
+);
 
-if(data){
+if(content){
 
-el.innerHTML = `
+target.innerHTML = `
 
 <div class="card">
-<div class="label">Hoje Aprendi</div>
-<p>${data.fact}</p>
+
+<div class="label">
+Aprendo ou Recordo?
 </div>
 
-<div class="card">
-<div class="label">Tendência do Dia</div>
-<p>${data.trend}</p>
+<div class="title">
+${content.learnTitle}
 </div>
-
-<div class="card">
-<div class="label">Conto de 1 Minuto</div>
-<p style="white-space:pre-line;">
-${data.zen}
-</p>
-</div>
-
-<div class="card">
-<div class="label">Desafio do Dia</div>
-<p>${data.challenge}</p>
 
 <details>
-<summary>Ver resposta</summary>
-<p>${data.answer}</p>
+
+<summary>
+Ver explicação
+</summary>
+
+<p>
+${content.learnDetail}
+</p>
+
 </details>
 
 </div>
+
+
+
+<div class="card">
+
+<div class="label">
+Foi assim em...
+</div>
+
+<ul style="
+margin-left:20px;
+line-height:1.8;
+">
+
+${content.historyTitles
+.map(item => `<li>${item}</li>`)
+.join("")}
+
+</ul>
+
+<details>
+
+<summary>
+Ver detalhes
+</summary>
+
+<p>
+${content.historyDetail}
+</p>
+
+</details>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="label">
+Um desafio
+</div>
+
+<div class="title">
+${content.challenge}
+</div>
+
+<details>
+
+<summary>
+Ver resposta
+</summary>
+
+<p>
+${content.challengeAnswer}
+</p>
+
+</details>
+
+</div>
+
+
+
+<div class="card">
+
+<div class="label">
+Contos e Lendas
+</div>
+
+<div class="title">
+${content.taleTitle}
+</div>
+
+<details>
+
+<summary>
+Ler o conto
+</summary>
+
+<p style="
+white-space:pre-line;
+">
+${content.taleText}
+</p>
+
+</details>
+
+</div>
+
 `;
 
 }
 else{
 
-el.innerHTML = `
+target.innerHTML = `
+
 <div class="card">
-<p>
-Conteúdo ainda não disponível.
-</p>
+
+<div class="label">
+UPortal
 </div>
+
+<p>
+
+Ainda não existe conteúdo preparado para esta data.
+
+</p>
+
+<p style="
+margin-top:12px;
+color:#9ca3af;
+">
+
+Volta mais tarde.
+
+</p>
+
+</div>
+
 `;
 
 }
@@ -109,4 +235,5 @@ Conteúdo ainda não disponível.
 </script>
 
 </body>
+
 </html>
