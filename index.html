@@ -3,24 +3,110 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+
 <title>UPortal</title>
+
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <div class="container">
 
-<h1>UPortal</h1>
+<header>
 
-<p class="tagline">
+<div class="logo">UPortal</div>
+
+<div class="tagline">
 Uma ideia. Uma história. Um desafio.
-</p>
+</div>
 
-<a class="btn" href="dias/segunda.html">
-Entrar
-</a>
+<div class="date" id="todayDate"></div>
+
+</header>
+
+<div id="content"></div>
+
+<footer>
+3 minutos melhor investidos hoje.
+</footer>
 
 </div>
+
+<script src="content.js"></script>
+
+<script>
+
+const hoje = new Date();
+
+const yyyy = hoje.getFullYear();
+
+const mm = String(
+hoje.getMonth()+1
+).padStart(2,"0");
+
+const dd = String(
+hoje.getDate()
+).padStart(2,"0");
+
+const key =
+`${yyyy}-${mm}-${dd}`;
+
+document.getElementById(
+"todayDate"
+).innerText = key;
+
+const data = CONTENT[key];
+
+const el =
+document.getElementById("content");
+
+if(data){
+
+el.innerHTML = `
+
+<div class="card">
+<div class="label">Hoje Aprendi</div>
+<p>${data.fact}</p>
+</div>
+
+<div class="card">
+<div class="label">Tendência do Dia</div>
+<p>${data.trend}</p>
+</div>
+
+<div class="card">
+<div class="label">Conto de 1 Minuto</div>
+<p style="white-space:pre-line;">
+${data.zen}
+</p>
+</div>
+
+<div class="card">
+<div class="label">Desafio do Dia</div>
+<p>${data.challenge}</p>
+
+<details>
+<summary>Ver resposta</summary>
+<p>${data.answer}</p>
+</details>
+
+</div>
+`;
+
+}
+else{
+
+el.innerHTML = `
+<div class="card">
+<p>
+Conteúdo ainda não disponível.
+</p>
+</div>
+`;
+
+}
+
+</script>
 
 </body>
 </html>
