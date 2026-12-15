@@ -155,54 +155,39 @@ challengeAnswer:
 "32. Cada número é o dobro do anterior.",
 
 taleTitle:
-"Quando o mestre perdeu o burro",
+"QUANDO O MESTRE PERDEU O BURRO",
 
 taleText:
-`Um discípulo correu apressadamente até ao mestre.
-"Mestre! Mestre! O seu burro fugiu!"
-O mestre olhou para ele e respondeu:
-"Que interessante."
-
-O discípulo ficou surpreendido.
-
-Passados dois dias voltou a correr.
-"Mestre! O burro voltou e trouxe três burros selvagens!"
-O mestre respondeu:
-"Que interessante."
-
-Mais alguns dias passaram.
-O filho do mestre tentou domar um dos burros selvagens, caiu e partiu uma perna.
-
-Os vizinhos lamentaram:
-"Que infelicidade!"
-
-O mestre respondeu:
-"Que interessante."
-
-Na semana seguinte chegaram soldados à aldeia para recrutar todos os jovens
-para uma guerra distante.
-
-Ao verem a perna partida deixaram o rapaz ficar.
-
-Os vizinhos exclamaram:
-"Que sorte!"
-
-O mestre respondeu novamente:
-"Que interessante."
-
-O discípulo, já sem conseguir conter a curiosidade, perguntou:
-"Mestre, porque responde sempre da mesma maneira?"
-
-O mestre sorriu.
-
-"Porque a maioria das pessoas decide demasiado cedo se algo é bom ou mau.
-Eu prefiro esperar para ver o resto da história."
-
-Muitas vezes julgamos os acontecimentos no primeiro capítulo, esquecendo-nos
-de que a vida ainda está a escrever os seguintes.
-
-Talvez algumas das nossas maiores sortes tenham começado por parecer azar.
-E alguns dos nossos maiores azares tenham começado por parecer sorte.`
+"Um discípulo correu apressadamente até ao mestre.\n" +
+"\"Mestre! Mestre! O seu burro fugiu!\"\n" +
+"O mestre respondeu:\n" +
+"\"Que interessante.\"\n" +
+"Passados dois dias voltou a correr.\n" +
+"\"Mestre! O burro voltou e trouxe três burros selvagens!\"\n" +
+"O mestre respondeu:\n" +
+"\"Que interessante.\"\n" +
+"Mais tarde, o filho do mestre tentou domar um dos burros " +
+"selvagens, caiu e partiu uma perna.\n" +
+"Os vizinhos lamentaram:\n" +
+"\"Que infelicidade!\"\n" +
+"O mestre respondeu:\n" +
+"\"Que interessante.\"\n" +
+"Na semana seguinte chegaram soldados para recrutar todos " +
+"os jovens da aldeia para a guerra.\n" +
+"Ao verem a perna partida deixaram o rapaz ficar.\n" +
+"Os vizinhos exclamaram:\n" +
+"\"Que sorte!\"\n" +
+"O mestre respondeu novamente:\n" +
+"\"Que interessante.\"\n" +
+"O discípulo perguntou:\n" +
+"\"Mestre, porque responde sempre da mesma maneira?\"\n" +
+"O mestre sorriu.\n" +
+"\"Porque as pessoas decidem cedo demais se algo é bom ou " +
+"mau. Eu prefiro esperar para ver o resto da história.\"\n" +
+"Talvez algumas das nossas maiores sortes tenham começado " +
+"por parecer azar.\n" +
+"E alguns dos nossos maiores azares tenham começado por " +
+"parecer sorte.",
 
 "2026-12-16": {
 
