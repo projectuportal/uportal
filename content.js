@@ -94,10 +94,10 @@ Moral: o presente merece mais atenção do que o futuro imaginado.`
 "2026-12-15": {
 
 learnTitle:
-"Quando um vulcão escreveu um romance\n",
-
+"Quando um vulcão escreveu um romance\n" +
+"Ciência, história e literatura\n\n",
+  
 learnDetail:
-"Ciência, história e literatura\n\n" +
 "Em abril de 1815, o vulcão Tambora, na ilha indonésia de Sumbawa, " +
 "entrou em erupção com uma violência sem paralelo na história " +
 "registada. Cinzas e gases de enxofre subiram à estratosfera e " +
@@ -118,13 +118,35 @@ learnDetail:
 "ainda hoje nos assombram.\n",
 
 historyTitles:[
-"1791 - Entram em vigor as primeiras emendas da Constituição dos EUA",
-"1966 - Morre Walt Disney",
-"2001 - Torre de Pisa reabre ao público"
+"14 DE DEZEMBRO DE 1962: A PRIMEIRA VISITA A OUTRO PLANETA",
+"14 DE DEZEMBRO DE 1900: NASCE A FÍSICA QUÂNTICA",
+"14 DE DEZEMBRO DE 1955: PORTUGAL ENTRA NA ONU"
 ],
 
 historyDetail:
-"Neste dia foram adotadas as primeiras dez emendas à Constituição dos EUA. Também ficou marcado pela morte de Walt Disney em 1966.",
+"14 DE DEZEMBRO DE 1962: A PRIMEIRA VISITA A OUTRO PLANETA\n" +
+"Foi há 64 anos que a Mariner 2 concluiu as primeiras " +
+"observações próximas bem-sucedidas de outro planeta. Passou " +
+"a cerca de 35 mil quilómetros de Vénus e, curiosamente, não " +
+"levava câmaras. Mediu, em vez disso, o calor: a superfície " +
+"rondava os 500 °C, o suficiente para derreter chumbo. " +
+"Sessenta e quatro anos depois, a mesma curiosidade chega a " +
+"Mercúrio.\n\n" +
+"14 DE DEZEMBRO DE 1900: NASCE A FÍSICA QUÂNTICA\n" +
+"Nesse dia, Max Planck apresentou à Sociedade Alemã de Física, " +
+"em Berlim, a sua explicação com quanta de energia, e 1900 é " +
+"geralmente considerado o ano de nascimento da física " +
+"moderna. O mais surpreendente é que o próprio Planck demorou " +
+"a perceber o que tinha feito: foi dos últimos a tentar um " +
+"regresso à física clássica.\n\n" +
+"14 DE DEZEMBRO DE 1955: PORTUGAL ENTRA NA ONU\n" +
+"Portugal candidatou-se em 1946 e foi recusado, e o mesmo " +
+"repetiu-se todos os anos até 1955, por causa do veto " +
+"soviético. A saída veio num pacote negociado entre as duas " +
+"superpotências: dezasseis países entraram juntos, entre eles " +
+"Portugal, Espanha, Irlanda, Itália, Áustria e Finlândia. " +
+"Cinco anos depois, a 14 de dezembro de 1960, a Assembleia " +
+"Geral aprovaria a Resolução 1514, sobre a descolonização.\n\n",
 
 challenge:
 "Qual o próximo número? 2, 4, 8, 16, ?",
@@ -133,20 +155,54 @@ challengeAnswer:
 "32. Cada número é o dobro do anterior.",
 
 taleTitle:
-"Quando serei sábio?",
+"Quando o mestre perdeu o burro",
 
 taleText:
-`Um discípulo perguntou:
+`Um discípulo correu apressadamente até ao mestre.
+"Mestre! Mestre! O seu burro fugiu!"
+O mestre olhou para ele e respondeu:
+"Que interessante."
 
-'Quando serei sábio?'
+O discípulo ficou surpreendido.
+
+Passados dois dias voltou a correr.
+"Mestre! O burro voltou e trouxe três burros selvagens!"
+O mestre respondeu:
+"Que interessante."
+
+Mais alguns dias passaram.
+O filho do mestre tentou domar um dos burros selvagens, caiu e partiu uma perna.
+
+Os vizinhos lamentaram:
+"Que infelicidade!"
 
 O mestre respondeu:
+"Que interessante."
 
-'Quando deixares de te preocupar em parecer sábio.'
+Na semana seguinte chegaram soldados à aldeia para recrutar todos os jovens
+para uma guerra distante.
 
-Moral: a aprendizagem começa quando desaparece a necessidade de impressionar.`
+Ao verem a perna partida deixaram o rapaz ficar.
 
-},
+Os vizinhos exclamaram:
+"Que sorte!"
+
+O mestre respondeu novamente:
+"Que interessante."
+
+O discípulo, já sem conseguir conter a curiosidade, perguntou:
+"Mestre, porque responde sempre da mesma maneira?"
+
+O mestre sorriu.
+
+"Porque a maioria das pessoas decide demasiado cedo se algo é bom ou mau.
+Eu prefiro esperar para ver o resto da história."
+
+Muitas vezes julgamos os acontecimentos no primeiro capítulo, esquecendo-nos
+de que a vida ainda está a escrever os seguintes.
+
+Talvez algumas das nossas maiores sortes tenham começado por parecer azar.
+E alguns dos nossos maiores azares tenham começado por parecer sorte.`
 
 "2026-12-16": {
 
