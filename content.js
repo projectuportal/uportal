@@ -94,10 +94,28 @@ Moral: o presente merece mais atenção do que o futuro imaginado.`
 "2026-12-15": {
 
 learnTitle:
-"Uma nuvem pode pesar centenas de toneladas.",
+"Quando um vulcão escreveu um romance\n",
 
 learnDetail:
-"Apesar de parecer leve e flutuante, uma nuvem contém enorme quantidade de água em gotículas minúsculas espalhadas por uma grande área.",
+"Ciência, história e literatura\n\n" +
+"Em abril de 1815, o vulcão Tambora, na ilha indonésia de Sumbawa, " +
+"entrou em erupção com uma violência sem paralelo na história " +
+"registada. Cinzas e gases de enxofre subiram à estratosfera e " +
+"arrefeceram o planeta, e 1816 ficou conhecido como o «ano sem " +
+"verão», com colheitas perdidas na Europa e na América do Norte.\n\n" +
+"Em junho desse ano, junto ao lago de Genebra, o frio e a chuva " +
+"prenderam em casa um grupo de amigos: Lord Byron, Percy Shelley, " +
+"Mary Shelley e o médico John Polidori. Para vencer o tédio, Byron " +
+"propôs que cada um escrevesse uma história de fantasmas. Dessa " +
+"competição nasceu a semente de Frankenstein, de Mary Shelley, " +
+"publicado em 1818, e O Vampiro, de Polidori, considerado um dos " +
+"antepassados da literatura de vampiros.\n\n" +
+"Há ainda uma hipótese popular, tratada com cautela pelos " +
+"historiadores: a escassez de aveia, e portanto de cavalos, terá " +
+"estimulado o alemão Karl Drais a inventar, em 1817, a «máquina de " +
+"correr», antepassada da bicicleta.\n\n" +
+"Um vulcão do outro lado do mundo, e dois géneros literários que " +
+"ainda hoje nos assombram.\n",
 
 historyTitles:[
 "1791 - Entram em vigor as primeiras emendas da Constituição dos EUA",
