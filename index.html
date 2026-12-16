@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UPortal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1 class="logo">UPortal</h1>
+    <p class="tagline">Uma dica. Uma viagem. Uma história...</p>
+    <p class="date" id="todayDate"></p>
+  </header>
+  <main id="content"><p>A carregar conteúdo...</p></main>
+  <footer class="footer">Volta amanhã para uma nova descoberta.</footer>
+</div>
+<script src="content.js"></script>
+<script>
+(function () {
+  const target = document.getElementById("content");
+  const today = new Date();
+  const fmt = new Intl.DateTimeFormat("pt-PT", {
+    day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Lisbon"
+  });
+  document.getElementById("todayDate").textContent = fmt.format(today);
+
+  function dateKey(value) {
+    return new Intl.DateTimeFormat("en-CA", {
+      year: "numeric", month: "2-digit", day: "2-digit", timeZone: "Europe/Lisbon"
+    }).format(value);
+  }
+  function addDays(start, offset) {
+    const date = new Date(start + "T12:00:00Z");
+    date.setUTCDate(date.getUTCDate() + offset);
+    return date.toISOString().slice(0, 10);
+  }
+  function node(tag, className, text) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text !== undefined) el.textContent = text;
+    return el;
+  }
+  function card(label, heading, explanation, button) {
+    const article = node("section", "card");
+    article.appendChild(node("h2", "label", label));
+    article.appendChild(node("div", "title", heading));
+    const details = document.createElement("details");
+    details.appendChild(node("summary", "", button));
+    details.appendChild(node("p", "explanation", explanation));
+    article.appendChild(details);
+    return article;
+  }
+  const i = Array.from({length: 7}, (_, n) => addDays(UPORTAL_WEEK_START, n))
+    .indexOf(dateKey(today));
+  target.replaceChildren();
+  if (i < 0) {
+    target.appendChild(card("UPortal", "Sem conteúdo para esta data.",
+      "Edita UPORTAL_WEEK_START e os sete dias no content.js.", "Como atualizar"));
+    return;
+  }
+  const item = UPORTAL_DAYS[i];
+  target.appendChild(card("Aprendo ou Recordo?", item.learnTitle,
+    item.learnDetail, "Ver explicação"));
+  target.appendChild(card("Foi assim em...", item.historyTitles.join("\n"),
+    item.historyDetail, "Ver detalhes"));
+  target.appendChild(card("Contos e Lendas", item.taleTitle,
+    item.taleText, "Ler o conto"));
+})();
+</script>
+</body>
+</html>
