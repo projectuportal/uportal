@@ -1,0 +1,74 @@
+/* UPortal: tema escuro, uma única coluna, compatível com ecrãs pequenos. */
+:root {
+  color-scheme: dark;
+  --bg: #111827;
+  --card: #1f2937;
+  --text: #f3f4f6;
+  --muted: #b6c0ce;
+  --line: #374151;
+  --accent: #93c5fd;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+.container { max-width: 760px; margin: 0 auto; padding: 22px 16px; }
+.site-header { margin-bottom: 28px; }
+.logo { margin: 0; font-size: clamp(2rem, 7vw, 2.5rem); letter-spacing: -0.04em; }
+.tagline { margin: 8px 0 0; color: var(--muted); line-height: 1.5; }
+.date {
+  display: block;
+  margin: 16px 0 0;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  text-transform: capitalize;
+}
+/* A data termina numa linha própria; o conteúdo começa numa nova linha abaixo. */
+main { display: block; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: clamp(18px, 5vw, 26px);
+  margin-bottom: 18px;
+}
+.label {
+  margin: 0 0 13px;
+  color: var(--accent);
+  font-size: 0.83rem;
+  letter-spacing: 0.055em;
+  text-transform: uppercase;
+}
+.title {
+  margin: 0;
+  font-size: clamp(1.12rem, 3.5vw, 1.45rem);
+  line-height: 1.45;
+  font-weight: 650;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+details { margin-top: 18px; }
+summary {
+  display: inline-block;
+  padding: 10px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 650;
+  list-style: none;
+}
+summary::-webkit-details-marker { display: none; }
+summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.reveal {
+  margin-top: 16px;
+  line-height: 1.75;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.notice { margin: 0; line-height: 1.7; color: var(--muted); }
+.footer { padding: 24px 0 32px; text-align: center; color: var(--muted); font-size: 0.92rem; }
