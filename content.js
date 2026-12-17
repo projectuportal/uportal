@@ -54,22 +54,21 @@ const UPORTAL_DAYS = [
     historyTitles: [
        "No dia 16 de Dezembro de 1497 (Vasco da Gama " +
        "navega para lá do limite conhecido pelos " +
-       "europeus)"\n\n
-    ],
+       "europeus)\n\n"],
     historyDetail:
-      "No dia 16 de Dezembro de 1497 (Vasco da Gama " +
+       "No dia 16 de Dezembro de 1497 (Vasco da Gama " +
        "navega para lá do limite conhecido pelos " +
        "europeus).\n\n" +
-      "Nove anos antes, Bartolomeu Dias chegara a esta " +
-      "costa de África e tivera de voltar atrás, com os " +
-      "navios danificados e os mantimentos a acabar.\n\n" +
-      "Em 1497, Vasco da Gama parte de Lisboa com quatro " +
-      "navios e cerca de 170 homens. A 16 de Dezembro, " +
-      "passa o rio do Grande Peixe, até onde Dias tinha " +
-      "chegado, e entra em águas que os europeus ainda " +
-      "não conheciam.\n\n" +
-      "Era o início de uma viagem que abriria o caminho " +
-      "marítimo para a Índia.",
+       "Nove anos antes, Bartolomeu Dias chegara a esta " +
+       "costa de África e tivera de voltar atrás, com os " +
+       "navios danificados e os mantimentos a acabar.\n\n" +
+       "Em 1497, Vasco da Gama parte de Lisboa com quatro " +
+       "navios e cerca de 170 homens. A 16 de Dezembro, " +
+       "passa o rio do Grande Peixe, até onde Dias tinha " +
+       "chegado, e entra em águas que os europeus ainda " +
+       "não conheciam.\n\n" +
+       "Era o início de uma viagem que abriria o caminho " +
+       "marítimo para a Índia.",
     taleTitle: "O pescador que já tinha aquilo que procurava.",
     taleText:
       "Um homem aconselhou o pescador a trabalhar mais para um dia descansar. " +
