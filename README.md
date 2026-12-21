@@ -1,2 +1,2 @@
 # uportal
-Uma ideia. Uma história. Um desafio. Todos os dias.
+Uma nota. Uma viagem. Uma história. Todos os dias.
