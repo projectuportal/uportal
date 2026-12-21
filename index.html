@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head><meta name="MSRAI_Label_c3feb43e-95d4-42a1-ae97-85d136991a95_AI_Disclosure" content="Made with AI">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UPortal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1 class="logo">UPortal</h1>
+    <p class="tagline">Uma dica. Uma viagem. Uma história...</p>
+    <div class="date-row">
+      <p class="date" id="todayDate"></p>
+      <label class="date-pick" for="datePicker">Ver outro dia
+        <input type="date" id="datePicker">
+      </label>
+    </div>
+  </header>
+  <main id="content"><p>A carregar conteúdo...</p></main>
+  <footer class="footer" id="footerNote">Amanhã... novo dia, nova descoberta!</footer>
+</div>
+<script src="content.js"></script>
+<script src="archive.js"></script>
+<script>
+(function () {
+  const FOOTER_NORMAL = "Amanhã... novo dia, nova descoberta!";
+  const FOOTER_EMPTY = "Hoje a missão é apenas respirar calmamente e ser feliz!";
+  const target = document.getElementById("content");
+  const footer = document.getElementById("footerNote");
+  const dateLabel = document.getElementById("todayDate");
+  const picker = document.getElementById("datePicker");
+  const fmt = new Intl.DateTimeFormat("pt-PT", {
+    day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Lisbon"
+  });
+
+  function dateKey(value) {
+    return new Intl.DateTimeFormat("en-CA", {
+      year: "numeric", month: "2-digit", day: "2-digit", timeZone: "Europe/Lisbon"
+    }).format(value);
+  }
+  function addDays(start, offset) {
+    const date = new Date(start + "T12:00:00Z");
+    date.setUTCDate(date.getUTCDate() + offset);
+    return date.toISOString().slice(0, 10);
+  }
+  function node(tag, className, text) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text !== undefined) el.textContent = text;
+    return el;
+  }
+  /* label e botão são opcionais; heading pode ser texto ou uma lista de
+     linhas; topic aparece por baixo do título; body pode ser texto ou um
+     elemento já construído. */
+  function card(label, heading, body, button, topic) {
+    const article = node("section", "card");
+    if (label) article.appendChild(node("h2", "label", label));
+    const title = node("div", "title");
+    if (Array.isArray(heading)) {
+      heading.forEach(function (line) {
+        title.appendChild(node("div", "title-line", line));
+      });
+    } else {
+      title.textContent = heading;
+    }
+    article.appendChild(title);
+    if (topic) article.appendChild(node("p", "topic", topic));
+    if (button) {
+      const details = document.createElement("details");
+      details.appendChild(node("summary", "", button));
+      details.appendChild(typeof body === "string"
+        ? node("p", "explanation", body) : body);
+      article.appendChild(details);
+    }
+    return article;
+  }
+  /* Três efemérides: o título repete-se a negrito no início de cada
+     explicação, e cada uma fica separada da seguinte por uma linha em branco. */
+  function historyBody(titles, details) {
+    const wrap = node("div", "explanation");
+    titles.forEach(function (title, n) {
+      const block = node("p", "efem");
+      block.appendChild(node("strong", "efem-head", title));
+      block.appendChild(document.createTextNode(details[n] || ""));
+      wrap.appendChild(block);
+    });
+    return wrap;
+  }
+
+  /* Conteúdo da semana atual (content.js) e arquivo das semanas
+     anteriores (archive.js), ambos indexados por data. */
+  const archive = typeof UPORTAL_ARCHIVE === "undefined" ? {} : UPORTAL_ARCHIVE;
+  const weekKeys = Array.from({length: 7}, (_, n) => addDays(UPORTAL_WEEK_START, n));
+  function findItem(key) {
+    const i = weekKeys.indexOf(key);
+    if (i >= 0 && UPORTAL_DAYS[i]) return UPORTAL_DAYS[i];
+    return archive[key];
+  }
+
+  const todayKey = dateKey(new Date());
+
+  function render(key) {
+    const item = findItem(key);
+    dateLabel.textContent = fmt.format(new Date(key + "T12:00:00Z"));
+    target.replaceChildren();
+    if (!item) {
+      const when = key === todayKey ? "hoje" : "este dia";
+      target.appendChild(card("", "Sem conteúdo para " + when + ". Objetivo: ser feliz 🙂"));
+      footer.textContent = FOOTER_EMPTY;
+      return;
+    }
+    footer.textContent = FOOTER_NORMAL;
+    const titles = [].concat(item.historyTitles);
+    const details = [].concat(item.historyDetail);
+    target.appendChild(card("Aprendo ou Recordo?", item.learnTitle,
+      item.learnDetail, "Explicação", item.learnTopic));
+    target.appendChild(card("Foi assim em...", titles,
+      historyBody(titles, details), "Detalhes"));
+    target.appendChild(card("Contos e Lendas", item.taleTitle,
+      item.taleText, "Ler o conto"));
+  }
+
+  /* Seletor de dia: começa no dia corrente e só permite dias do passado
+     (ou o próprio dia). O primeiro dia possível é o do conteúdo mais antigo. */
+  const firstKey = Object.keys(archive).concat(weekKeys).sort()[0];
+  picker.max = todayKey;
+  if (firstKey && firstKey <= todayKey) picker.min = firstKey;
+  picker.value = todayKey;
+  picker.addEventListener("change", function () {
+    let key = picker.value || todayKey;
+    if (key > todayKey) key = todayKey;
+    picker.value = key;
+    render(key);
+  });
+
+  render(todayKey);
+})();
+</script>
+</body>
+</html>
