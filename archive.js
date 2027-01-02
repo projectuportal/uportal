@@ -720,7 +720,7 @@ const UPORTAL_ARCHIVE = {
       "— Aprendi uma coisa — disse Tenzin. — O Norbu não anda quando lhe " +
       "mandam. Anda quando percebe que vamos juntos.\n\n" +
       "— Isso não vale só para iaques — respondeu a avó, e serviu-lhe mais " +
-      "chá de manteiga."
+      "chá e roti com manteiga."
   },
   "2027-01-04": {
     quoteText: "O universal é o local sem paredes.",
@@ -826,8 +826,8 @@ const UPORTAL_ARCHIVE = {
       "— Perdi um debate — anunciou, a repartir o saco — e ganhei uma " +
       "lição.\n\n" +
       "— Qual? — perguntaram eles, de boca cheia.\n\n" +
-      "— Que nem todas as perguntas precisam de resposta. Algumas só " +
-      "precisam de ser comidas."
+      "— Que nem todas as perguntas precisam de resposta. Por vezes " +
+      "basta... uma prova."
   },
   "2027-01-06": {
     quoteText: "Nada de grande se conseguiu sem entusiasmo.",
@@ -838,7 +838,7 @@ const UPORTAL_ARCHIVE = {
       "Foi o pasteleiro Baltazar Castanheiro, da Confeitaria Nacional, em " +
       "Lisboa, que trouxe a receita de França e a apresentou aos " +
       "portugueses em 1869. A fava escondida na massa, que obriga quem a " +
-      "encontra a pagar o bolo do ano seguinte, é tradição do Dia de Reis.",
+      "encontra a pagar o bolo do ano seguinte, era tradição do Dia de Reis.",
     historyTitle:
       "No dia 6 de janeiro de 1838 (Samuel Morse faz a primeira " +
       "demonstração pública do telégrafo)",
@@ -858,10 +858,10 @@ const UPORTAL_ARCHIVE = {
       "família conhecia de cor: quem encontrasse a fava pagava o bolo do " +
       "ano seguinte.\n\n" +
       "Por isso, cada fatia era mordida com a desconfiança de um detetive. " +
-      "O tio Jorge cortava a sua em pedacinhos, a cunhada Teresa passava " +
+      "O tio Rui cortava a sua em pedacinhos, a cunhada Ana passava " +
       "os dentes pela massa como quem faz uma revista alfandegária, e o " +
-      "pequeno Tomás mastigava devagar, com ar de quem ia a tribunal.\n\n" +
-      "— Isto nunca foi tão tenso — murmurou o primo Rui.\n\n" +
+      "pequeno Vasco mastigava devagar, com ar de quem ia a tribunal.\n\n" +
+      "— Isto nunca foi tão tenso — murmurou o primo Nuno.\n\n" +
       "Foi então que o avô Armando, com uma fatia enorme no prato, parou " +
       "de mastigar. Fez uma cara estranha. Tirou qualquer coisa da boca, " +
       "escondeu-a depressa no guardanapo e sorriu para a sala.\n\n" +
