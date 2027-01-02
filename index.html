@@ -6,7 +6,7 @@
   <title>Pausa</title>
   <link rel="stylesheet" href="style.css">
   <style>
-    /* Máxima do início do dia */
+    /* Quote */
     .quote-card { border-left: 4px solid var(--accent); }
     .quote-text { font-size: 26px; line-height: 1.4; font-weight: 600; font-style: italic; margin-bottom: 12px; overflow-wrap: anywhere; }
     .quote-author { color: var(--muted); font-size: 14px; margin: 0; }
@@ -57,9 +57,7 @@
     if (text !== undefined) el.textContent = text;
     return el;
   }
-  /* label e botão são opcionais; heading pode ser texto ou uma lista de
-     linhas; topic aparece por baixo do título; body pode ser texto ou um
-     elemento já construído. */
+  /* label and button are optional */
   function card(label, heading, body, button, topic) {
     const article = node("section", "card");
     if (label) article.appendChild(node("h2", "label", label));
@@ -82,7 +80,7 @@
     }
     return article;
   }
-  /* Máxima do início do dia: a parte mais importante, por isso vem primeiro. */
+  /* Quote 1st */
   function quoteCard(text, author) {
     const article = node("section", "card quote-card");
     article.appendChild(node("h2", "label", "Pensamento do dia"));
@@ -90,11 +88,10 @@
     if (author) article.appendChild(node("p", "quote-author", "— " + author));
     return article;
   }
-  /* Uma só efeméride por dia (aceita também o formato antigo, com lista). */
+  /* Event. Accepts Lists */
   function first(value) { return Array.isArray(value) ? value[0] : value; }
 
-  /* Conteúdo da semana atual (content.js) e arquivo das semanas
-     anteriores (archive.js), ambos indexados por data. */
+  /* Atual week and archive */
   const archive = typeof UPORTAL_ARCHIVE === "undefined" ? {} : UPORTAL_ARCHIVE;
   const weekKeys = Array.from({length: 7}, (_, n) => addDays(UPORTAL_WEEK_START, n));
   function findItem(key) {
@@ -126,8 +123,7 @@
       item.taleText, "Ler o conto"));
   }
 
-  /* Seletor de dia: começa no dia corrente e só permite dias do passado
-     (ou o próprio dia). O primeiro dia possível é o do conteúdo mais antigo. */
+  /* Actual day, and historical */
   const firstKey = Object.keys(archive).concat(weekKeys).sort()[0];
   picker.max = todayKey;
   if (firstKey && firstKey <= todayKey) picker.min = firstKey;
